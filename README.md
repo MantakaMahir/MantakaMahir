@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=190&section=header&text=Mantaka%20Mahir&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=I%20break%20security%20tools.%20Politely.&descSize=18&descAlignY=58" alt="Mantaka Mahir" width="100%" />
 
-<a href="https://mantakamahir.github.io/contribution/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=8250DF&center=true&vCenter=true&width=640&height=45&lines=Founding+Engineer+%40+Gotiq;I+read+security+tools+for+fun.;When+one+blinks%2C+I+send+the+fix.;One+PR+a+day+keeps+the+CVEs+away." alt="Founding Engineer at Gotiq. I read security tools for fun. When one blinks, I send the fix." /></a>
+<a href="https://mantakamahir.github.io/contribution/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=8250DF&center=true&vCenter=true&width=760&height=45&lines=Building+Gotiq%2C+your+AI+agent%27s+security+engineer;I+read+security+tools+for+fun.;When+one+blinks%2C+I+send+the+fix.;One+PR+a+day+keeps+the+CVEs+away." alt="Building Gotiq, your AI agent's security engineer. I read security tools for fun. When one blinks, I send the fix." /></a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-1F2328?style=for-the-badge&logo=githubpages&logoColor=white)](https://mantakamahir.github.io/)
 [![Notebook](https://img.shields.io/badge/Contribution_notebook-B31D28?style=for-the-badge&logo=bookstack&logoColor=white)](https://mantakamahir.github.io/contribution/)
@@ -13,7 +13,7 @@
 
 ## 👋 The short version
 
-I'm the founding engineer at [Gotiq](https://gotiq.co/), where I build security testing for AI agents. My hobby is the same thing with other people's code: I open a scanner that security teams trust, read until something looks too easy, and prove it wrong.
+I'm building [Gotiq](https://gotiq.co/), your AI agent's security engineer: it turns any coding agent into a careful security tester. My hobby is the same thing with other people's code: I open a scanner that security teams trust, read until something looks too easy, and prove it wrong.
 
 <table>
 <tr>
