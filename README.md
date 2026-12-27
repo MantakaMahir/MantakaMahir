@@ -15,32 +15,6 @@
 
 I'm building [Kaiken](https://gotiq.co/kaiken/), your AI agent's security engineer: it turns any coding agent into a careful security tester. My hobby is the same thing with other people's code: I open a scanner that security teams trust, read until something looks too easy, and prove it wrong.
 
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-
-### 🔍 Hunt
-
-Bugs nobody has reported: taint analysis that dropped data, cloud checks that skipped firewalls, AI judges that missed text across a line break.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-### 🛡️ Secure
-
-MCP servers, LLM guardrails and red-teaming tools. This is my day job at Gotiq, so the bugs I find are the ones I care about.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-### 🚀 Ship
-
-A desktop app in Rust, mobile apps in Flutter and Kotlin, RAG systems in Python and Next.js. I finish things.
-
-</td>
-</tr>
-</table>
-
 ## 🏆 My code runs in
 
 <div align="center">
