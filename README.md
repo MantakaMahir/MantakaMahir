@@ -48,6 +48,11 @@ A desktop app in Rust, mobile apps in Flutter and Kotlin, RAG systems in Python 
 <table>
 <tr>
 <td align="center" width="200">
+<a href="https://github.com/openai/codex-security/pull/4389"><img src="https://github.com/openai.png?size=160" width="72" height="72" alt="OpenAI" /></a>
+<br /><b>OpenAI</b>
+<br /><sub>Codex Security · code scanning</sub>
+</td>
+<td align="center" width="200">
 <a href="https://github.com/microsoft/PyRIT/pull/5224"><img src="https://github.com/microsoft.png?size=160" width="72" height="72" alt="Microsoft" /></a>
 <br /><b>Microsoft</b>
 <br /><sub>PyRIT · AI red teaming</sub>
@@ -65,7 +70,7 @@ A desktop app in Rust, mobile apps in Flutter and Kotlin, RAG systems in Python 
 </tr>
 </table>
 
-**Open-source contributor to security tools from Microsoft, Cisco and Aqua Security.**
+**Open-source contributor to security tools from OpenAI, Microsoft, Cisco and Aqua Security.**
 
 `pick a trusted tool` → `read until something looks too easy` → `break it on purpose` → `fix it with tests`
 
