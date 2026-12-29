@@ -12,7 +12,7 @@
 
 ## 👋 The short version
 
-I'm building [Kaiken](https://gotiq.co/kaiken/), your AI agent's security engineer: it turns any coding agent into a careful security tester. My hobby is the same thing with other people's code: I open a scanner that security teams trust, read until something looks too easy, and prove it wrong.
+I'm building [Kaiken](https://gotiq.co/), your AI agent's security engineer: it turns any coding agent into a careful security tester. My hobby is the same thing with other people's code: I open a scanner that security teams trust, read until something looks too easy, and prove it wrong.
 
 ## 🏆 My code runs in
 
@@ -62,6 +62,7 @@ I'm building [Kaiken](https://gotiq.co/kaiken/), your AI agent's security engine
 
 | | Project | What it is |
 | --- | --- | --- |
+| 🛡️ | [**Kaiken**](https://github.com/GotiqLab/kaiken) | Open security harness for AI coding agents: gated, sandboxed security testing with proof (alpha) |
 | 🎙️ | [**hanasu**](https://github.com/MantakaMahir/hanasu) | Hold a key, talk, and it types. Open-source voice typing for Mac, Windows and Linux, in Rust |
 | ⚖️ | [**BanglaLex**](https://github.com/MantakaMahir/BanglaLex) | Verifiable legal research and a multi-agent courtroom simulator for Bangladesh |
 | 🧾 | [**belegflow**](https://github.com/MantakaMahir/belegflow) | Local-first AI document intake with German tax classification |
