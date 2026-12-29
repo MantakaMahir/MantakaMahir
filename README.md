@@ -52,7 +52,7 @@ I'm building [Kaiken](https://gotiq.co/kaiken/), your AI agent's security engine
 
 `pick a trusted tool` → `read until something looks too easy` → `break it on purpose` → `fix it with tests`
 
-<sub>More fixes in review at Trivy, promptfoo, LiteLLM and Opengrep</sub>
+<sub>More fixes in review at Google ADK, Microsoft Agent Governance Toolkit, Trivy, promptfoo, LiteLLM and Opengrep</sub>
 
 <img src="https://streak-stats.demolab.com?user=MantakaMahir&hide_border=true&ring=8250DF&fire=F0883E&currStreakLabel=8250DF" alt="Contribution streak" />
 
