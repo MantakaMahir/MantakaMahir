@@ -20,22 +20,27 @@ I'm building [Kaiken](https://gotiq.co/kaiken/), your AI agent's security engine
 
 <table>
 <tr>
-<td align="center" width="200">
+<td align="center" width="165">
 <a href="https://github.com/openai/codex-security/pull/4389"><img src="https://github.com/openai.png?size=160" width="72" height="72" alt="OpenAI" /></a>
 <br /><b>OpenAI</b>
 <br /><sub>Codex Security · code scanning</sub>
 </td>
-<td align="center" width="200">
+<td align="center" width="165">
 <a href="https://github.com/microsoft/PyRIT/pull/5224"><img src="https://github.com/microsoft.png?size=160" width="72" height="72" alt="Microsoft" /></a>
 <br /><b>Microsoft</b>
 <br /><sub>PyRIT · AI red teaming</sub>
 </td>
-<td align="center" width="200">
+<td align="center" width="165">
+<a href="https://github.com/awslabs/cli-agent-orchestrator/pull/2141"><img src="https://github.com/awslabs.png?size=160" width="72" height="72" alt="AWS Labs" /></a>
+<br /><b>AWS Labs</b>
+<br /><sub>CLI Agent Orchestrator · multi-agent coding</sub>
+</td>
+<td align="center" width="165">
 <a href="https://github.com/cisco-ai-defense/mcp-scanner/pull/374"><img src="https://github.com/cisco-ai-defense.png?size=160" width="72" height="72" alt="Cisco AI Defense" /></a>
 <br /><b>Cisco</b>
 <br /><sub>MCP Scanner · agent security</sub>
 </td>
-<td align="center" width="200">
+<td align="center" width="165">
 <a href="https://github.com/aquasecurity/trivy-checks/pulls?q=is%3Apr+author%3AMantakaMahir+is%3Amerged"><img src="https://github.com/aquasecurity.png?size=160" width="72" height="72" alt="Aqua Security" /></a>
 <br /><b>Aqua Security</b>
 <br /><sub>Trivy checks · cloud security</sub>
@@ -43,7 +48,7 @@ I'm building [Kaiken](https://gotiq.co/kaiken/), your AI agent's security engine
 </tr>
 </table>
 
-**Open-source contributor to security tools from OpenAI, Microsoft, Cisco and Aqua Security.**
+**Open-source contributor to AI and security tools from OpenAI, Microsoft, AWS Labs, Cisco and Aqua Security.**
 
 `pick a trusted tool` → `read until something looks too easy` → `break it on purpose` → `fix it with tests`
 
