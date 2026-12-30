@@ -26,6 +26,11 @@ I'm building [Kaiken](https://gotiq.co/), your AI agent's security engineer: it 
 <br /><sub>Codex Security · code scanning</sub>
 </td>
 <td align="center" width="165">
+<a href="https://github.com/google/adk-go/pull/3273"><img src="https://github.com/google.png?size=160" width="72" height="72" alt="Google" /></a>
+<br /><b>Google</b>
+<br /><sub>Agent Development Kit · AI agents</sub>
+</td>
+<td align="center" width="165">
 <a href="https://github.com/microsoft/PyRIT/pull/5224"><img src="https://github.com/microsoft.png?size=160" width="72" height="72" alt="Microsoft" /></a>
 <br /><b>Microsoft</b>
 <br /><sub>PyRIT · AI red teaming</sub>
@@ -48,11 +53,11 @@ I'm building [Kaiken](https://gotiq.co/), your AI agent's security engineer: it 
 </tr>
 </table>
 
-**Open-source contributor to AI and security tools from OpenAI, Microsoft, AWS Labs, Cisco and Aqua Security.**
+**Open-source contributor to AI and security tools from OpenAI, Google, Microsoft, AWS Labs, Cisco and Aqua Security.**
 
 `pick a trusted tool` → `read until something looks too easy` → `break it on purpose` → `fix it with tests`
 
-<sub>More fixes in review at Google ADK, Microsoft Agent Governance Toolkit, Trivy, promptfoo, LiteLLM and Opengrep</sub>
+<sub>More fixes in review at Microsoft Agent Governance Toolkit, Trivy, promptfoo, LiteLLM and Opengrep</sub>
 
 <img src="https://streak-stats.demolab.com?user=MantakaMahir&hide_border=true&ring=8250DF&fire=F0883E&currStreakLabel=8250DF" alt="Contribution streak" />
 
