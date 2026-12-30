@@ -45,19 +45,14 @@ I'm building [Kaiken](https://gotiq.co/), your AI agent's security engineer: it 
 <br /><b>Cisco</b>
 <br /><sub>MCP Scanner · agent security</sub>
 </td>
-<td align="center" width="165">
-<a href="https://github.com/aquasecurity/trivy-checks/pulls?q=is%3Apr+author%3AMantakaMahir+is%3Amerged"><img src="https://github.com/aquasecurity.png?size=160" width="72" height="72" alt="Aqua Security" /></a>
-<br /><b>Aqua Security</b>
-<br /><sub>Trivy checks · cloud security</sub>
-</td>
 </tr>
 </table>
 
-**Open-source contributor to AI and security tools from OpenAI, Google, Microsoft, AWS Labs, Cisco and Aqua Security.**
+**Open-source contributor to AI and security tools from OpenAI, Google, Microsoft, AWS Labs and Cisco.**
 
 `pick a trusted tool` → `read until something looks too easy` → `break it on purpose` → `fix it with tests`
 
-<sub>More fixes in review at Microsoft Agent Governance Toolkit, Trivy, promptfoo, LiteLLM and Opengrep</sub>
+<sub>More fixes in review at Microsoft Agent Governance Toolkit, promptfoo, LiteLLM and Opengrep</sub>
 
 <img src="https://streak-stats.demolab.com?user=MantakaMahir&hide_border=true&ring=8250DF&fire=F0883E&currStreakLabel=8250DF" alt="Contribution streak" />
 
